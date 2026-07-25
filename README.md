@@ -20,12 +20,11 @@ This script builds and installs a custom `libfprint` from the [lbssousa/libfprin
 
 1. Installs build dependencies (meson, ninja, dev libraries)
 2. Clones the lbssousa libfprint fork with the goodixtls53xd driver
-3. **Patches the matching threshold** from 24 → 30 (fixes false accepts — see below)
-4. Builds it with GCC 14 compatibility flags
-5. Installs the custom `libfprint-2.so` to `/usr/lib`
-6. Updates systemd hwdb and triggers udev
-7. Restarts `fprintd` service
-8. Verifies the sensor is detected
+3. Builds it with GCC 14 compatibility flags
+4. Installs the custom `libfprint-2.so` to `/usr/lib`
+5. Updates systemd hwdb and triggers udev
+6. Restarts `fprintd` service
+7. Verifies the sensor is detected
 
 ## Quick Start
 
