@@ -31,7 +31,7 @@ This script builds and installs a custom `libfprint` from the [lbssousa/libfprin
 
 ```bash
 # 1. Download the script
-wget https://raw.githubusercontent.com/ELY3M/Goodix-27c6-538d-Fingerprint-Fix-for-Ubuntu22-24/main/fix-goodix-538d-fingerprint.sh
+wget https://raw.githubusercontent.com/ELY3M/Goodix-27c6-538d-Fingerprint-Fix-for-Ubuntu22-24/master/fix-goodix-538d-fingerprint.sh
 
 # 2. Make it executable
 chmod +x fix-goodix-538d-fingerprint.sh
