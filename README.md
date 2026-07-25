@@ -3,7 +3,7 @@
 Enable the **Goodix 27c6:538d** fingerprint sensor on Ubuntu 26.04 LTS (and derivatives).
 
 ## Elys Changes  
-I tried several different repos till I found this repo here https://github.com/lbssousa/libfprint   
+I tried several different goodix driver repos till I found this repo here https://github.com/lbssousa/libfprint   
 that 100% worked for me.    
 
 ## The Problem
@@ -129,7 +129,7 @@ The driver expects firmware version `GF5298_GM168SEC_APP_13016` on the sensor. T
 
 ## Platform Support
 
-- **Ubuntu 26.04 LTS** (tested and confirmed working)
+- **Ubuntu 26.04 LTS** (tested and confirmed working on Dell Inspiron 7506 2-in-1)
 - Should work on Ubuntu 22.04+ and derivatives (Pop!_OS, Linux Mint, etc.)
 - Other distros: build manually using meson (the script is Ubuntu-specific)
 
@@ -137,6 +137,7 @@ The driver expects firmware version `GF5298_GM168SEC_APP_13016` on the sensor. T
 
 This fix is based on the work of many people in the Linux fingerprint community:
 
+- **[MohamedAladdin/Goodix-27c6-538d-Fingerprint-Fix-for-Ubuntu22-24]https://github.com/MohamedAladdin/Goodix-27c6-538d-Fingerprint-Fix-for-Ubuntu22-24)** — Thanks to this guy for the sh file to help build and install the driver
 - **[lbssousa/libfprint](https://github.com/lbssousa/libfprint)** — the fork with the 53xd driver
 - **[barsikus007/libfprint](https://github.com/barsikus007/libfprint)** (merge/upstream-1.94.9) — updated merge with upstream 1.94.9
 - **[goodix-fp-linux-dev](https://github.com/goodix-fp-linux-dev)** — reverse engineering the Goodix TLS protocol
