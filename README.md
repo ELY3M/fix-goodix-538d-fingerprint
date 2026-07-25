@@ -137,7 +137,7 @@ The driver expects firmware version `GF5298_GM168SEC_APP_13016` on the sensor. T
 
 This fix is based on the work of many people in the Linux fingerprint community:
 
-- **[MohamedAladdin/Goodix-27c6-538d-Fingerprint-Fix-for-Ubuntu22-24]https://github.com/MohamedAladdin/Goodix-27c6-538d-Fingerprint-Fix-for-Ubuntu22-24)** — Thanks to this guy for the sh file to help build and install the driver
+- **[MohamedAladdin/Goodix-27c6-538d-Fingerprint-Fix-for-Ubuntu22-24](https://github.com/MohamedAladdin/Goodix-27c6-538d-Fingerprint-Fix-for-Ubuntu22-24)** — Thanks to this guy for the sh file to help build and install the driver
 - **[lbssousa/libfprint](https://github.com/lbssousa/libfprint)** — the fork with the 53xd driver
 - **[barsikus007/libfprint](https://github.com/barsikus007/libfprint)** (merge/upstream-1.94.9) — updated merge with upstream 1.94.9
 - **[goodix-fp-linux-dev](https://github.com/goodix-fp-linux-dev)** — reverse engineering the Goodix TLS protocol
